@@ -3,7 +3,7 @@ The Star Mail resource pack adds textures for letters, such as the following:
 
 ![textures](https://github.com/user-attachments/assets/aa8bf07c-aa3d-46de-b966-6122370c51b3)
 
-### Download:
+### Download
 
 - [StarMail-pack-1.21.zip](https://github.com/user-attachments/files/16733798/StarMail-pack-1.21.zip)
 - [StarMail-pack-1.20.zip](https://github.com/user-attachments/files/16733796/StarMail-pack-1.20.zip)
