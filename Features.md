@@ -22,6 +22,7 @@ Star Mail is compatible with Dynamp. Dynmap is a web based map for Minecraft ser
 To learn more about configuring your Dynmap, go to the configuration page [here](https://gitlab.com/swordo/starmail/wikis/setup/configuration#integrations).
 
 ![dyn](https://github.com/user-attachments/assets/09a8010e-1feb-4b59-bade-3ad85c25f19d)
+![dynmap-2-opt](https://github.com/user-attachments/assets/1204d3a6-6a85-44c6-9369-9a2f2d2c96f5)
 
 # <a name="mail">Mail Items</a>
 
@@ -55,7 +56,7 @@ Information about both packages and sent mail are tracked and stored while the s
 
 To register a mailboxes, players simply need to place a mailbox block. By default, each player can register one mailbox. Clicking on your mailbox will open a menu for viewing and collecting received mail. 
 
-![mailbox-self-555](https://github.com/user-attachments/assets/2f6d21ad-3b3e-4fc1-9870-5316abb70165)
+![mailbox-self-555](https://github.com/user-attachments/assets/8eeb3679-158f-4102-8400-d5496d83d467)
 
 Clicking on another player's mailbox will open a menu. Insert a valid mail item and click the arrow to send mail. 
 
