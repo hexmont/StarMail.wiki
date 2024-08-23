@@ -8,7 +8,7 @@
 
 ### <a NAME="download">Downloading the API</a>
 
-The Star Mail plugin jar contains the API. If you do not already have the jar, you can download the latest version [here](https://www.spigotmc.org/resources/star-mail.TODO#LINK/).
+The Star Mail plugin jar contains the API. If you do not already have the jar, you can download the latest version [here](https://www.spigotmc.org/resources/starmail-reloaded.119106/).
 
 ### <a NAME="instance">Getting an instance of the API</a>
 
