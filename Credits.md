@@ -1,16 +1,16 @@
 Star Mail supporters and contributors:
 
-### Original Author:
+### Original Author
 - sword7
 
-### Maintainer:
+### Maintainer
 - SadShrimpyy
 
-### Artists:
+### Artists
 - Zykana
 - Mailboxes
 
-### Translators:
+### Translators
 - Deeckoy - Russian
 - Bananaa - French
 - starnos - German
