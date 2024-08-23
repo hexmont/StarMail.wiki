@@ -1,5 +1,5 @@
 # Installation
-1. Download Star Mail. You can find the latest version [here](https://www.spigotmc.org/resources/star-mail.TODO/).
+1. Download Star Mail. You can find the latest version [here](https://www.spigotmc.org/resources/starmail-reloaded.119106/).
 1. Stop your server completely.
 3. Place the Star Mail jar in your server's plugins directory.
 4. Start your server, allowing the default configuration to be generated.
