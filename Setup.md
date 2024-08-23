@@ -6,7 +6,7 @@
 5. Stop your server.
 6. Continue to Configuration.
 
-# Configuring
+# Configuriation
 ## config.yml
 
 After installing the plugin, the default config.yml file will be generated in your server's plugins/StarMail directory.
