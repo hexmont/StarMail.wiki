@@ -1,7 +1,7 @@
 # Resource Pack
 The Star Mail resource pack adds textures for letters, such as the following:
 
-![textures](https://github.com/user-attachments/assets/aa8bf07c-aa3d-46de-b966-6122370c51b3)
+![Mailbox](https://github.com/user-attachments/assets/edf43ab3-7d1a-4d9e-a4d3-24d63cf22496)
 
 ### Download
 
