@@ -85,7 +85,7 @@
 - <a href="#block">Block Nodes</a>
 - <a href="#craft">Crafting Nodes</a>
 - <a href="#email">Email Nodes</a>
-- <a href="#blacklist">Blacklist Nodes</a>
+- <a href="#blacklistperm">Blacklist Nodes</a>
 
 ### <a name="general">General Nodes</a>
 - **mail.\*** : grants all Star Mail permissions
@@ -115,8 +115,8 @@
 - **mail.email.send** : grants access to /sendto
 - **mail.email.box** : grants access to /mailbox
 
-### <a name="blacklist">Blacklist Nodes</a>
-- **mail.blacklist : grants all blacklist management permissions
+### <a name="blacklistperm">Blacklist Nodes</a>
+- **mail.blacklist** : grants all blacklist management permissions
 
 # <a name="crafting">Crafting</a>
 
