@@ -115,10 +115,10 @@
 - **mail.email.send** : grants access to /sendto
 - **mail.email.box** : grants access to /mailbox
 
-# <a name="crafting">Crafting</a>
-
 ### <a name="blacklist">Blacklist Nodes</a>
 - **mail.blacklist : grants all blacklist management permissions
+
+# <a name="crafting">Crafting</a>
 
 - [Letter and Quill](#letter-and-quill)
 - [Dyed Letter](#dyed-letter)
