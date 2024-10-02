@@ -10,6 +10,7 @@
 - <a href="#sendto">/sendto</a>
 - <a href="#starmail">/starmail</a>
 - <a href="#warehouse">/warehouse</a>
+- <a href="#blacklist">/blacklist</a>
 
 > This list breaks each command down by word. <br><br> The [ ] brackets are used to show variables, or what you need to fill in. <br> The {bleh/blah/bluh} is used to show that the input can be multiple words.
 
@@ -71,11 +72,20 @@
   - delete [type] - delete warehouse entry
   - list - list all warehouse entries
 
+### <a name="blacklist">/blacklist</a>
+- /blacklist
+  - help - show blacklist help
+  - add - add the held item to the blacklist
+  - list - show the codes in the blacklist
+  - remove - remove the held item to the blacklist
+  - reload - reload the in-game configuration lists, to match the file one
+
 # <a name="permissions">Permissions</a>
 - <a href="#general">General Nodes</a>
 - <a href="#block">Block Nodes</a>
 - <a href="#craft">Crafting Nodes</a>
 - <a href="#email">Email Nodes</a>
+- <a href="#blacklist">Blacklist Nodes</a>
 
 ### <a name="general">General Nodes</a>
 - **mail.\*** : grants all Star Mail permissions
@@ -106,6 +116,9 @@
 - **mail.email.box** : grants access to /mailbox
 
 # <a name="crafting">Crafting</a>
+
+### <a name="blacklist">Blacklist Nodes</a>
+- **mail.blacklist : grants all blacklist management permissions
 
 - [Letter and Quill](#letter-and-quill)
 - [Dyed Letter](#dyed-letter)
