@@ -15,6 +15,8 @@
 
 - [Warehouse](#warehouse)
 
+- [Blacklist](#blacklist)
+
 # <a name="map">Dynmap</a>
 
 Star Mail is compatible with Dynamp. Dynmap is a web based map for Minecraft servers. You can download it [here](https://www.spigotmc.org/resources/dynmap.274/). Dynmap behaviour can be edited in the integrations.yml file.
@@ -115,3 +117,10 @@ The Style page will only appear if the entry item is a sealed package or written
 **From Page:**
 
 The From page is used to change the name that appears after the "From: " text in the recipient's mailbox. Any item with a custom name can be used to update the text.
+
+
+![blacklist](https://github.com/user-attachments/assets/faf4aed6-e4f3-4070-af98-5606b8584bfa)
+
+From version 2.1.1, StarMail introduces the Blacklist feature!
+
+With this system, you'll be able to ban specific items from being sent via email. The blacklist is configured in the file located at StarMail/plugins/blacklist.yml. Inside this file, you'll find a list of codes that uniquely identify each banned item.
