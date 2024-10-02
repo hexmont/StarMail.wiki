@@ -120,6 +120,6 @@ The From page is used to change the name that appears after the "From: " text in
 
 # <a name="blacklist">Blacklist</a>
 
-From version 2.1.1, StarMail introduces the Blacklist feature!
+From version 2.1.0, StarMail introduces the Blacklist feature!
 
 With this system, you'll be able to ban specific items from being sent via email. The blacklist is configured in the file located at StarMail/plugins/blacklist.yml. Inside this file, you'll find a list of codes that uniquely identify each banned item.
