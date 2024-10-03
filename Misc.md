@@ -9,6 +9,7 @@ The plugin offers the possibility to download and use the provided texture pack,
 
 [StarMail - Universal.zip](https://github.com/user-attachments/files/16784216/StarMail.-.Universal.zip)
 
-[Tests.zip](https://github.com/user-attachments/files/17245816/Tests.zip)
+[Tests.zip](https://github.com/user-attachments/files/17246024/Tests.zip)
+
 
 [TestResourcePack.zip](https://github.com/user-attachments/files/17245895/TestResourcePack.zip)
