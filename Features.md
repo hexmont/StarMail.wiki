@@ -125,10 +125,15 @@ From version 2.1.0, StarMail introduces the Blacklist feature!
 With this system, you'll be able to ban specific items from being sent via email. The blacklist is configured in the file located at StarMail/plugins/blacklist.yml. Inside this file, you'll find a list of attributes identify a specified banned item.
 
 For each line in the blacklist, it will be possible to ban up to 3 attributes: name, type or description. it is possible to select them using the pipe character. Here are some examples:
+
 `/blacklist add type|name`
+
 `/blacklist add type`
+
 `/blacklist add name|description`
-...
+
+`...`
+
 
 Specifically, any item that will have the match with all the listed attributes will be banned.
 
