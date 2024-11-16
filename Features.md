@@ -144,5 +144,3 @@ If I were to ban the NAME attribute of the item named “Axe,” then all items 
 If I were to ban the TYPE attribute of the item having type “DIAMOND_AXE”, then all items having type “DIAMOND_AXE” will be banned.
 
 The same reasoning applies if more attributes were specified.
-
-Translated with DeepL.com (free version)
