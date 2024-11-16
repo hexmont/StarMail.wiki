@@ -122,4 +122,20 @@ The From page is used to change the name that appears after the "From: " text in
 
 From version 2.1.0, StarMail introduces the Blacklist feature!
 
-With this system, you'll be able to ban specific items from being sent via email. The blacklist is configured in the file located at StarMail/plugins/blacklist.yml. Inside this file, you'll find a list of codes that uniquely identify each banned item.
+With this system, you'll be able to ban specific items from being sent via email. The blacklist is configured in the file located at StarMail/plugins/blacklist.yml. Inside this file, you'll find a list of attributes identify a specified banned item.
+
+For each line in the blacklist, it will be possible to ban up to 3 attributes: name, type or description. it is possible to select them using the pipe character. Here are some examples:
+`/blacklist add type|name`
+`/blacklist add type`
+`/blacklist add name|description`
+...
+
+Specifically, any item that will have the match with all the listed attributes will be banned.
+
+Ex 1: If I were to ban the NAME attribute of the item named “Axe,” then all items named “Axe” will be banned.
+
+Ex 2: If I were to ban the TYPE attribute of the item having type “DIAMOND_AXE”, then all items having type “DIAMOND_AXE” will be banned.
+
+The same reasoning applies if more attributes were specified.
+
+Translated with DeepL.com (free version)
