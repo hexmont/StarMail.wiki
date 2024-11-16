@@ -137,9 +137,11 @@ For each line in the blacklist, it will be possible to ban up to 3 attributes: n
 
 Specifically, any item that will have the match with all the listed attributes will be banned.
 
-Ex 1: If I were to ban the NAME attribute of the item named “Axe,” then all items named “Axe” will be banned.
+**Example 1:**
+If I were to ban the NAME attribute of the item named “Axe,” then all items named “Axe” will be banned.
 
-Ex 2: If I were to ban the TYPE attribute of the item having type “DIAMOND_AXE”, then all items having type “DIAMOND_AXE” will be banned.
+**Example 2:**
+If I were to ban the TYPE attribute of the item having type “DIAMOND_AXE”, then all items having type “DIAMOND_AXE” will be banned.
 
 The same reasoning applies if more attributes were specified.
 
