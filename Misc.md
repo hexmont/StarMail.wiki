@@ -3,7 +3,9 @@ The Star Mail resource pack adds textures for letters, such as the following:
 
 ![Mailbox](https://github.com/user-attachments/assets/edf43ab3-7d1a-4d9e-a4d3-24d63cf22496)
 
-The plugin offers the possibility to download and use the provided texture pack, when a player join the server. So they don't have to load and unload each time. Otherwise, here is the download. 
+The plugin offers the possibility to download and use the provided texture pack, when a player join the server. So they don't have to load and unload each time. Otherwise, here is the download.
+
+You can also configure a customized server-side resourcepack to be used.
 
 ### Download
 
